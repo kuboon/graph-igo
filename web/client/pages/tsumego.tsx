@@ -17,7 +17,7 @@ export const bare = true;
  * no zoom, since a pinch on the board is never meant as one.
  */
 export const viewport =
-  "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover";
+  "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content";
 
 export default function TsumegoPage(_handle: Handle) {
   return () => <Tsumego />;
